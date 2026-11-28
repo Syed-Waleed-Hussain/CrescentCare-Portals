@@ -1,0 +1,8 @@
+.business-hr .business-hero{background:#184536;border-color:#a5d9a7}
+.business-insurance .business-hero{background:#182f56;border-color:#92b5f2}
+.business-insurance .business-hero small,.business-insurance .business-hero p{color:#d8e6ff}
+.business-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:.75rem;margin:1rem 0;padding:1rem;border:1px solid var(--border);border-radius:.75rem}
+.business-fields p{grid-column:1/-1;color:var(--critical)}
+.business .field{margin:.65rem 0}
+.business .ops-list a{overflow-wrap:anywhere}
+

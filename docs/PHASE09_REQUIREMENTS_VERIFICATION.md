@@ -1,0 +1,56 @@
+# Phase 09 official requirements verification
+
+Source: C:\Downloads\Portals-Functional-Overview.docx, Crescent Care, Portals Functional Overview. The workspace path reference/Portals-Functional-Overview(1).docx is absent. The explicitly supplied source has 16 saved pages. The DOCX body was read in full and the page boundaries were verified using read-only Word pagination. Phase 09 requires a frontend preview and retains TPA Operations as a fifth workspace.
+
+| Source page | Official requirement | Baseline route and behavior | Baseline | Required work and verification |
+| --- | --- | --- | --- | --- |
+| 1 | Title and contents | / and /experience introduce the portal | COMPLETE | No application requirement from the cover |
+| 2 | Blank page | No screens | COMPLETE | No application requirement |
+| 3 | Four portal purposes and system context | / and /experience introduce five roles | COMPLETE | Retain TPA as the fifth role. Entry and CEO regression specs |
+| 4 | Member credentials, sign up, invalid credentials, support and account actions | /demo/member selects a fictional role and /portal/member/support handles support | PARTIAL | Production authentication and telemedicine require external services outside this preview |
+| 4 | Member dashboard insurance cards, identifiers, employee and covered dependents, benefit limits and maternity flags | MyCare Home and wallet show the Essential household and selected insurance card | PARTIAL | Explicit contract and member enrollment, policy cards and policy-specific details |
+| 4 | Profile summary, recent claims, approved/rejected proportions, summary spending, limit gauges | Member Home lists care and claim work with legacy plan context | PARTIAL | Derive summaries and selection from policy ledger |
+| 5 | Personal record, policy selector, plan and document codes, expandable dependents and downloadable card | Member profile, family view and print wallet use one policy | PARTIAL | Contract-specific member details and cards. Member wallet regression |
+| 5 | Utilization policy selector, benefit limits, remaining balances, per-person and family-pool behavior, detail | /portal/member/utilization sums settled approved claims against one plan | PARTIAL | Isolate claims and enrollment by policy, support shared limits |
+| 5 | Reimbursement with number/type/file per row, amount and new reference | /portal/member/need-care creates a linked claim, claim details accept a later receipt | PARTIAL | Add multi-row submission with metadata-only privacy and unique references |
+| 6 | Submitted and processed tabs, date/reference/person/status filters and detail fields, grouped document links | /portal/member/claims has stage and status select, reference search, detail timeline and download | PARTIAL | Policy-scoped records, typed metadata and date/person filtering |
+| 7 | HR entry, account and dashboard calendar, policy/lives/premium/activity/amount metrics | /demo/hr and Workforce Home show single group coverage, analytics reports some counts | PARTIAL | Add configured policy metrics and data-driven charts. Preview role entry remains browser-local |
+| 7–8 | Policy/employee analysis with premiums, count, status, payable, paid, savings and totals | /portal/hr/analytics contains aggregate counts, age/relation, settled amount and provider trend | PARTIAL | Add filterable tables, privacy controls and full payable metrics |
+| 7–8 | Relation/age analysis, rankings and intimation/paid/payable trends | WorkforceAnalytics suppresses groups under three and shows reported versus settled totals | PARTIAL | Add remaining rankings and payable trends with privacy-preserving exports |
+| 8–9 | Insured persons, processed claims and submitted claims reports with policy, collapsible filters, paging, clear, detail and export | /portal/hr/reports exports three record sets with one policy option | PARTIAL | Render underlying scoped rows with filters, paging and sanitized downloads |
+| 9 | Hospital and lab panels and six forms | /portal/hr/reports has eight fictional reference downloads | COMPLETE | Keep downloads marked as references. Existing build and HR reports |
+| 10 | Facility account, dashboard date/location, totals and 12-month trend | Provider home, active facility, and /portal/provider/analytics show scope and a reported/paid trend | PARTIAL | Complete metrics and payable trend. Provider regression verifies facility filtering |
+| 10 | Six report statuses, filters by patient, claim, ID, service and diagnosis, detail and dates | Claims & Billing has status controls and detail. Settlements shares recorded payment reference | PARTIAL | Add facility report with required statuses, fields and filter combinations |
+| 11 | Five-step approval intake with patient/card choice, contact, clinical/admission data, identity evidence and sender | /portal/provider/authorizations/new validates required editorial flow and stores attachment metadata | PARTIAL | Distinct card and covered-patient selection, formatted lookup, ID front and history filters |
+| 11 | All Approvals with patient, insured, card, date and contact, six filters | /portal/provider/authorizations lists facility requests and links to review timeline | PARTIAL | Populate history fields and meaningful filters |
+| 11 | Bills history and claim-first submission lookup | /portal/provider/claims supports itemized invoices; /settlements tracks payment | PARTIAL | Locate existing eligible references and show facility bill history with official fields |
+| 12–13 | Claims department validation, insurer decision, finance handoff, separation and scoped views | TPA review hands off validated claims to /portal/insurance/funding. Legacy advisory escalation is separate | PARTIAL | Expand insurer and pool scope and decision stages. Phase 08 funding and settlement tests |
+| 12–13 | Insurer admin, reviewer, viewer and separate portal admin identities | FundingDesk role switcher, read-only viewer and portal administrator | PARTIAL | Add partner, pool and user configuration and enforce assignment |
+| 13–14 | Amounts and deductions, pool commitments and owed, pipeline, overview and stage drilldowns | Single PKR 50,000 pool with unpaid reservation and settlement accounting | PARTIAL | Multiple pools and enriched claims detail. Owed amount must follow paid bridge funding |
+| 14 | Claims stages, search, types/client/payee/date filters, sorting, details and version history | /portal/insurance/claims has reference/status filters and claim history | PARTIAL | Model stable claim family, versions, funding stages and scoped detail |
+| 15 | Grouped pool approval, bridge and return with confirmation, outstanding exposure, replay-safe decisions | FundingDesk acts on one claim. Return missing | PARTIAL | Validate grouped selections atomically and reserve only within free funds |
+| 15 | Maker-checker proposals, rejection/withdrawal, dedicated references, actor and history, no self-approval | Single-claim proposal events, reviewer/admin role guards | PARTIAL | Add first-class grouped proposals, named owners and history |
+| 15–16 | Whole-request bridge decision, one selection, release before payment, audited paid amount owed | Single-claim TPA Finance Head review and partner allocation | PARTIAL | Add request entity, subset selection, release and paid amount reconciliation |
+| 16 | Portal admin partner/pool/user configuration and finance sync | Read-only Portal Administrator option in funding desk | MISSING | Local configuration and activity. Finance sync is outside this preview |
+| 13–16 | Latest version only, return/cancel/supersede, payment hold/retry and no duplicate settlement | Funding checks latest validation event; shared TPA payment and settlement with reference | PARTIAL | Explicit version history, written requirements, hold/retry and terminal state rules |
+| 16 | Text minimums, insurer isolation and safe repeated submissions | Five-character rejection, ten-character bridge, scoped claims and single-case guards | PARTIAL | Apply rules across every grouped decision and version |
+| 16 | Bank details, accounting, finance integration, top-ups and test-only tools are outside official portal scope | Preview has no connections, bank access or live transfers | COMPLETE | Preserve preview disclosure and separate opt-in fictional showcase controls |
+
+## Phase 09 implementation outcomes
+
+| Pages | Outcome | Status | Acceptance evidence and remaining scope |
+| --- | --- | --- | --- |
+| 1–3 | Word confirmed the contents, blank page and overview boundaries | COMPLETE | Full DOCX body and read-only pagination |
+| 4–5 | Three selectable policies, explicit enrollment, policy cards, profile lists and utilization | PARTIAL | Member policy Playwright test. Full dashboard gauges, maternity flags, profile fields and credential/sign-up flows remain open |
+| 5–6 | Policy-scoped reimbursement with typed document rows, preview and filters | PARTIAL | Reimbursement Playwright test confirms the Operations link and metadata-only storage. Original-file retrieval and all prescribed claim detail columns remain open |
+| 7–8 | Policy totals, comparable payable and paid trend, relation and age aggregation | PARTIAL | HR analytics route, report test and responsive capture. Premium, employee-wise breakdown and remaining rankings are open |
+| 8–9 | Policy selector, filtered report rows, paging, clear, CSV and eight references | PARTIAL | HR filter/browser regression. Submitted-claim detail and additional official report fields remain open |
+| 10–11 | Facility report tabs, case links, diagnosis and service filters, received dates, payable/paid and payment reference | PARTIAL | Facility report Playwright test and provider regression. Full treatment period, explicit bill-to-existing-claim lookup, advanced approvals history and policy-aware authorization search remain open |
+| 12–14 | Existing partner identity controls, funding scope and current allocation metrics | PARTIAL | Role and pool tests. One configured insurer and pool. Editable partner and user administration remain open |
+| 14–15 | Grouped decisions for pool approval, bridge and return, with proposal references and recorded event history | PARTIAL | Grouped transition tests. Large background jobs and per-claim finance integration are outside this frontend |
+| 15–16 | Whole-request bridge review, single subset allocation, release before payment, paid bridge amount | COMPLETE | Grouped bridge transition test and existing Finance Head flow. The ledger represents fictional payments |
+| 13–16 | Versioned return, correction, cancellation, supersession, hold and retry | COMPLETE | Operations lifecycle browser test. Current claim reference persists and settlement is terminal |
+| 16 | Insurer/pool/user management; disabled identities; accounting-system sync | MISSING | Editable portal administration, multiple configured insurer accounts and real finance sync remain unavailable |
+| 16 | No bank details, transfers, payment connections or pool top-ups | COMPLETE | Preview disclosure and source inspection |
+
+Phase 09 scenario data adds 22 deterministic policy-linked claims through opt-in replacement. Shared records feed the existing Pulse and prioritized grouped funding, returned claim and payment hold alerts. Full multi-employer scenarios and seeded grouped decisions remain open.

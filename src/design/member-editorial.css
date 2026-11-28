@@ -1,0 +1,86 @@
+/* MyCare uses paper, engraved detail and a deliberate split between care and administration. */
+.workspace--mycare .my-title h1 { font-size:clamp(2.9rem,5.5vw,5rem); }
+.my-title { border-bottom:1px solid var(--border); padding-bottom:1.25rem; margin-bottom:1.65rem; }
+.my-panel { border-radius:.5rem; padding:clamp(1rem,2.3vw,1.7rem); }
+.my-panel-head h2,.my-family-detail h2 { font:400 clamp(1.65rem,3vw,2.35rem)/1.05 var(--display); letter-spacing:0; }
+.my-avatar { border-radius:50%; }
+.my-home .my-hero {
+  background:#dae5d2; color:#17382c; border-radius:.5rem; min-height:325px;
+  padding:clamp(1.4rem,4.4vw,3.6rem); display:grid; align-items:center;
+}
+[data-theme="dark"] .my-home .my-hero { background:#283e30; color:#fbf0db; }
+.my-hero .my-hero-copy { grid-area:1/1; max-width:62%; }
+.my-hero h1 { font-size:clamp(3.2rem,6.9vw,7.35rem); }
+.my-hero .my-hero-label,.my-hero h1 + p,.my-hero-policy { color:inherit; }
+.my-hero .my-hero-label { letter-spacing:.12em; }
+.my-hero .my-hero-art { opacity:.45; width:min(68%,680px); filter:grayscale(.3); }
+.my-hero .my-hero-action { background:#234839; color:#fff9e9; }
+.my-hero .my-hero-action:hover { background:#18392c; }
+.my-hero .my-hero-secondary { color:inherit; background:transparent; border-color:currentColor; }
+.my-hero .my-hero-secondary:hover { background:#ffffff26; }
+.my-hero-wallet {
+  position:relative; z-index:2; grid-area:1/1; justify-self:end; align-self:center;
+  width:min(33%,295px); min-height:137px; padding:1rem 1.15rem;
+  display:flex; flex-direction:column; justify-content:space-between; gap:.45rem;
+  color:#f9edcc; background:#213d30; border:1px solid #9b9873; border-radius:.7rem;
+  box-shadow:0 20px 35px #142a3440; transform:rotate(-6deg); transition:transform .2s ease;
+}
+.my-hero-wallet:hover,.my-hero-wallet:focus-visible { transform:rotate(0); }
+.my-hero-wallet span { display:flex; align-items:center; gap:.55rem; font-size:.82rem; }
+.my-hero-wallet strong { font:400 clamp(1.4rem,2.7vw,2.35rem)/1 var(--display); margin-top:1rem; }
+.my-hero-wallet small { color:#e5d6ab; }
+.my-home .my-shortcuts { gap:0; margin-block:1.1rem 1.65rem; border-block:1px solid var(--border); }
+.my-home .my-shortcuts a { background:transparent; border:0; border-radius:0; min-height:58px; padding:.65rem; }
+.my-home .my-shortcuts a + a { border-inline-start:1px solid var(--border); }
+.my-home .my-shortcuts a:hover { background:var(--hover); transform:none; }
+.my-home-grid { gap:1.1rem 1.7rem; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); }
+.my-home-grid .my-panel { box-shadow:none; }
+.my-home-grid .my-home-briefing { border:0; background:var(--surface); box-shadow:var(--shadow); border-top:3px solid var(--primary); }
+.my-home-grid section[aria-labelledby="home-family"],
+.my-home-grid section[aria-labelledby="home-activity"] { border:0; border-block-start:1px solid var(--border); background:transparent; padding-inline:0; }
+.my-family-mini li + li { border-top:1px solid var(--border); }
+.my-briefing-next { background:var(--secondary-action); border-radius:.32rem; }
+.my-support-callout { background:var(--linen); border:0; }
+.my-wallet { background:var(--linen); border:0; }
+.my-wallet .my-wallet-layout { gap:clamp(1rem,3vw,2.7rem); padding:1.4rem .1rem .8rem; }
+.my-health-card {
+  min-height:290px; padding:clamp(1rem,2.7vw,1.9rem); border:1px solid #8a9273; border-radius:1.1rem;
+  background:linear-gradient(130deg,#20392b 20%,#2a4c3b 71%,#315441);
+  box-shadow:0 16px 36px #192b2860; color:#fff5dd;
+}
+.my-health-card::before {
+  inset:-31% -19% auto auto; width:83%; aspect-ratio:1; border:0; box-shadow:none;
+  background:repeating-radial-gradient(ellipse at 55% 47%,transparent 0 10px,#e0c18b42 11px 12px,transparent 13px 18px);
+  transform:rotate(-20deg) scaleY(.75);
+}
+.my-health-card .my-card-person h2 { font:400 clamp(2.1rem,4.1vw,3.45rem)/1 var(--display); letter-spacing:0; color:#fff4d9; }
+.my-card-brand > span { color:#f1ddb1; }
+.my-health-card .my-card-bottom dd { font-variant-numeric:tabular-nums; }
+.my-card-reissue { padding:.7rem 0; border-top:1px solid var(--border); margin-top:.45rem; }
+.my-card-reissue .button { margin-top:.35rem; }
+.my-coverage-banner { background:var(--secondary-action); border:0; border-inline-start:3px solid var(--primary); }
+.my-benefit { padding-block:.95rem .1rem; }
+.my-benefit > div > strong { font-size:1.15rem; font-variant-numeric:tabular-nums; }
+.my-family-list button,.my-choice-list label { border-radius:.35rem; min-height:54px; }
+.my-family-detail { background:var(--linen); border:0; }
+.my-provider,.my-claim-row,.my-record-row { border-inline:0; border-top:0; border-radius:0; background:transparent; }
+.my-provider .my-avatar { background:var(--secondary-action); color:var(--primary); }
+.my-provider:hover,.my-claim-row:hover,.my-record-row:hover { background:var(--surface); }
+.my-claims-summary { border:0; border-block:1px solid var(--border); border-radius:0; background:var(--secondary-action); padding:1rem; }
+.my-claim-filters { background:var(--linen); border:0; }
+.my-claim-row { padding-block:1rem; }
+.my-claim-row h2 { letter-spacing:-.02em; }
+.my-claim-amount { font-variant-numeric:tabular-nums; }
+.my-timeline li { padding-bottom:1.25rem; }
+.my-timeline li:first-child strong { color:var(--primary); }
+@media(max-width:720px) {
+  .my-home-grid { grid-template-columns:minmax(0,1fr); }
+  .my-home .my-hero { min-height:0; }
+  .my-hero .my-hero-copy { max-width:none; grid-area:auto; }
+  .my-hero-wallet { grid-area:auto; width:100%; max-width:310px; justify-self:start; transform:none; margin-top:1.35rem; min-height:110px; }
+  .my-hero-wallet strong { margin-top:.35rem; }
+  .my-hero .my-hero-art { width:100%; opacity:.26; }
+  .my-home .my-shortcuts a:nth-child(3) { border-inline-start:0; }
+  .my-health-card { min-height:255px; }
+}
+

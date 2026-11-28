@@ -1,0 +1,11 @@
+.experience{padding-block:clamp(1rem,4vw,3rem)}
+.experience .ops-hero{background:#152f43}
+.experience .ops-hero h1{max-width:24ch}
+.experience-scenarios{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.7rem}
+.experience-scenarios .button{display:grid;justify-content:start;text-align:left;white-space:normal;padding:1rem}
+.experience-scenarios .button small{color:inherit}
+.experience ol{padding-inline-start:1.3rem}
+.experience li{margin-block:.5rem}
+.experience progress{accent-color:var(--primary);width:100%}
+
+@media (min-width:600px) and (max-width:1120px){.experience-scenarios{grid-template-columns:repeat(2,minmax(0,1fr))}} @media(max-width:599px){.experience-scenarios{grid-template-columns:minmax(0,1fr)}}

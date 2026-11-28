@@ -1,0 +1,59 @@
+.daily-briefing { --feature:var(--warning-bg); }
+.daily-heading > p { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.35rem 1rem; align-items:baseline; }
+.daily-heading time { color:var(--muted); font-size:.88rem; font-weight:550; font-variant-numeric:tabular-nums; }
+.daily-heading h1 { font-size:clamp(3.1rem,6vw,6.2rem); margin-top:.55rem; }
+.daily-briefing .pulse-banner { background:transparent; color:var(--text); border-radius:0; border-bottom:1px solid var(--border); padding:.2rem 0 1rem; }
+.daily-briefing .pulse-orb { background:var(--secondary-action); color:var(--primary); border:0; width:44px; height:44px; border-radius:50%; }
+.daily-briefing .pulse-orb svg { width:21px; }
+.daily-briefing .pulse-banner h2 { font-size:1.12rem; margin:0 0 .2rem; letter-spacing:-.025em; }
+.daily-briefing .pulse-banner p { color:var(--secondary); }
+.daily-briefing .pulse-status { background:var(--success-bg); color:var(--success); border:0; border-radius:2rem; }
+.daily-briefing .pulse-status--attention { background:var(--warning-bg); color:var(--warning); }
+.daily-briefing .pulse-session { background:transparent; padding:.8rem 0 0; margin:0; border:0; border-top:1px solid var(--border); border-radius:0; }
+.daily-briefing .pulse-session h2 { font-size:.9rem; }
+.daily-briefing .pulse-session p { font-size:.87rem; }
+.daily-briefing .pulse-grid { grid-template-columns:minmax(0,1fr) minmax(215px,.37fr); gap:clamp(1rem,3vw,2.6rem); margin-top:1.2rem; }
+.daily-briefing .next-actions { border:0; border-radius:0; background:var(--linen); padding:1.15rem; }
+.daily-briefing .next-actions h2 { font:400 1.75rem/1 var(--display); }
+.daily-briefing .next-actions ol { counter-reset:briefing; }
+.daily-briefing .next-actions li a { justify-content:start; gap:.7rem; min-height:53px; }
+.daily-briefing .next-actions li a::before { counter-increment:briefing; content:counter(briefing,decimal-leading-zero); font-family:var(--display); font-size:1.35rem; color:var(--copper); }
+.daily-briefing .next-actions li a > svg { margin-inline-start:auto; }
+.daily-briefing .alert-stack { gap:0; }
+.daily-briefing .alert-card {
+  grid-template-columns:auto minmax(0,1fr) auto; border:0; border-bottom:1px solid var(--border);
+  border-radius:0; background:transparent; padding:.7rem .15rem; gap:.6rem; min-width:0;
+}
+.daily-briefing .alert-card.alert-featured { background:var(--feature); border:0; border-inline-start:3px solid var(--warning); border-radius:.4rem; padding:1rem; margin-bottom:.55rem; }
+.daily-briefing .alert-featured h3 { font:400 clamp(1.7rem,3vw,2.55rem)/1.04 var(--display); letter-spacing:0; }
+.daily-briefing .alert-icon { width:34px; height:34px; border-radius:50%; }
+.daily-briefing .alert-icon svg { width:17px; }
+.daily-briefing .alert-meta { margin:0 0 .2rem; }
+.daily-briefing .alert-main { overflow-wrap:anywhere; }
+.daily-briefing .alert-main p { margin:.22rem 0 0; }
+.daily-briefing .alert-links { display:flex; flex-wrap:wrap; align-items:flex-start; gap:0 .8rem; }
+.daily-briefing .alert-links details { margin:0; max-width:100%; }
+.daily-briefing .alert-links details[open] { flex-basis:100%; }
+.daily-briefing .alert-links summary,.daily-briefing .alert-links .my-text-link { min-height:44px; font-size:.82rem; }
+.daily-briefing .alert-actions .button { border-color:transparent; background:transparent; }
+.daily-briefing .alert-actions .button:hover { background:var(--hover); }
+.daily-briefing .alert-positive .alert-meta .badge { background:transparent; padding-inline:0; }
+@media(max-width:850px) {
+  .daily-briefing .pulse-grid { grid-template-columns:minmax(0,1fr); }
+}
+@media(max-width:570px) {
+  .daily-briefing .alert-card { grid-template-columns:auto minmax(0,1fr); }
+  .daily-briefing .alert-actions { grid-column:2; justify-self:start; }
+  .daily-briefing .pulse-banner { align-items:start; }
+  .daily-briefing .pulse-status { justify-self:start; }
+}
+
+.daily-briefing .next-actions .pulse-session { margin-top:1rem; }
+.daily-briefing .pulse-banner p { max-width:54ch; }
+.daily-briefing .pulse-banner { border-bottom:0; padding-bottom:.4rem; }
+.daily-briefing .alert-actions { grid-column:3; }
+@media(max-width:570px) {
+  .daily-briefing .alert-actions { grid-column:2; }
+  .daily-briefing .alert-links { gap:0 .45rem; }
+  .daily-briefing .alert-card { row-gap:.15rem; }
+}

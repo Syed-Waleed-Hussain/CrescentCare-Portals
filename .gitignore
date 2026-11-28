@@ -1,0 +1,9 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+
+/test-results-*/
+/phase*-source-*.zip
+*.log
+.vercel/

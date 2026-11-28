@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 365" fill="none">
+  <defs>
+    <path id="petal" d="M266 185C158 145 99 83 119 43c26-46 150 5 204 105 39 74 29 155-12 173-41 14-109-46-127-128"/>
+  </defs>
+  <g stroke="#426a4e" stroke-width=".85" opacity=".8" transform="translate(16 1)">
+    <use href="#petal" transform="rotate(0 270 182)"/>
+    <use href="#petal" transform="rotate(20 270 182)"/>
+    <use href="#petal" transform="rotate(40 270 182)"/>
+    <use href="#petal" transform="rotate(60 270 182)"/>
+    <use href="#petal" transform="rotate(80 270 182)"/>
+    <use href="#petal" transform="rotate(100 270 182)"/>
+    <use href="#petal" transform="rotate(120 270 182)"/>
+    <use href="#petal" transform="rotate(140 270 182)"/>
+    <use href="#petal" transform="rotate(160 270 182)"/>
+    <use href="#petal" transform="rotate(180 270 182)"/>
+    <use href="#petal" transform="rotate(200 270 182)"/>
+    <use href="#petal" transform="rotate(220 270 182)"/>
+    <use href="#petal" transform="rotate(240 270 182)"/>
+    <use href="#petal" transform="rotate(260 270 182)"/>
+    <use href="#petal" transform="rotate(280 270 182)"/>
+    <use href="#petal" transform="rotate(300 270 182)"/>
+    <use href="#petal" transform="rotate(320 270 182)"/>
+    <use href="#petal" transform="rotate(340 270 182)"/>
+  </g>
+  <circle cx="286" cy="183" r="157" stroke="#8d775b" stroke-dasharray="1 5"/>
+  <path d="M286 15v27m0 282v26M118 183h26m284 0h27" stroke="#8d775b"/>
+</svg>
+

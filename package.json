@@ -1,0 +1,36 @@
+{
+  "name": "crescentcare",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5",
+    "@fontsource-variable/manrope": "^5",
+    "@fontsource/instrument-serif": "^5.3.0",
+    "lucide-react": "^0",
+    "motion": "^12",
+    "qrcode-generator": "^2.0.4",
+    "react": "^19",
+    "react-dom": "^19",
+    "react-router-dom": "^7",
+    "read-excel-file": "^9.3.20",
+    "zustand": "^5"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1",
+    "@tailwindcss/vite": "^4",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^5",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "vite": "^7"
+  }
+}

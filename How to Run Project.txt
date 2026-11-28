@@ -1,0 +1,5 @@
+Step 01: Open folder in power shell
+
+Step 02: Type command : npm run dev
+
+Step 03:  Open Local host
